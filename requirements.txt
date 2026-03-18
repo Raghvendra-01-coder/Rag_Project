@@ -1,0 +1,6 @@
+chromadb
+langchain
+llama-index
+langchain-experimental
+langchain-openai
+langchain-ollama
